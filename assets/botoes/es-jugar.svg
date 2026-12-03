@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="87" height="32" viewBox="0 0 87 32" role="img" aria-label="Jugar">
+  <rect x="0.5" y="0.5" width="86" height="31" rx="7" fill="#2da44e" stroke="#1f883d"/>
+  <g transform="translate(14 9)"><polygon points="2,0.5 2,13.5 13,7" fill="#fff"/></g>
+  <text x="36" y="21" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#ffffff" textLength="37" lengthAdjust="spacingAndGlyphs">Jugar</text>
+</svg>

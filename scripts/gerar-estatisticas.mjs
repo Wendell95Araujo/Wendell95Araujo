@@ -186,6 +186,17 @@ const TEXTOS = {
     estrelas: 'Stars received',
     nota: 'Rank',
   },
+  es: {
+    locale: 'es-419',
+    tituloStats: 'Estadísticas de GitHub',
+    tituloLangs: 'Lenguajes más usados',
+    commits: 'Commits (públicos y privados)',
+    prs: 'Pull requests',
+    issues: 'Issues',
+    repos: 'Repositorios',
+    estrelas: 'Estrellas recibidas',
+    nota: 'Nota',
+  },
 };
 
 const FONTE = "-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif";

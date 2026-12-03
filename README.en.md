@@ -1,6 +1,6 @@
 <div align="center">
 
-[🇧🇷 Português](README.md) &nbsp;|&nbsp; 🇺🇸 **English**
+<a href="README.md"><img src="https://flagcdn.com/w40/br.png" width="24" alt="Brasil" align="absmiddle" /> Português</a> &nbsp;|&nbsp; <img src="https://flagcdn.com/w40/us.png" width="24" alt="United States" align="absmiddle" /> **English** &nbsp;|&nbsp; <a href="README.es.md"><img src="https://flagcdn.com/w40/es.png" width="24" alt="España" align="absmiddle" /> Español</a>
 
 # Hi, I'm Wendell Araújo! 👋
 
@@ -18,19 +18,21 @@ I'm a full stack developer who likes turning ideas into digital products that wo
 
 ## 🚀 Featured projects
 
-### <img src="assets/logos/fs.png" alt="" height="36" align="absmiddle" /> FS Conceito e Beleza
+### <img src="assets/logos/fs.png" alt="" width="36" height="36" align="absmiddle" /> FS Conceito e Beleza
 Management system for a beauty salon, in real use. It covers scheduling, clients, appointments, cash register, commissions, catalog and inventory, with admin, professional and front-desk roles. Clients book and follow their appointments in a dedicated app.
 
 **Angular · TypeScript · Firebase (Realtime Database, Auth, Cloud Functions) · PWA**
-🔒 Private code · 🌐 [Salon website](https://fs-conceito-beleza.web.app)
 
-### <img src="assets/logos/laisa.png" alt="" height="36" align="absmiddle" /> Studio Laisa Novais Hair Concept
+<img src="assets/botoes/en-private.svg" alt="Private code" height="32" /> <a href="https://fs-conceito-beleza.web.app"><img src="assets/botoes/en-site.svg" alt="Visit site" height="32" /></a>
+
+### <img src="assets/logos/laisa.png" alt="" width="36" height="36" align="absmiddle" /> Studio Laisa Novais Hair Concept
 Responsive website for a beauty salon. It presents services, promotions and a portfolio, and sends clients straight to WhatsApp to book.
 
 **HTML · CSS · JavaScript · jQuery · Firebase Hosting**
-🔒 Private code · 🌐 [Visit site](https://laisa-novais-hair-concept.web.app)
 
-### <img src="assets/logos/row5.png" alt="" height="36" align="absmiddle" /> Row 5 Online
+<img src="assets/botoes/en-private.svg" alt="Private code" height="32" /> <a href="https://laisa-novais-hair-concept.web.app"><img src="assets/botoes/en-site.svg" alt="Visit site" height="32" /></a>
+
+### <img src="assets/logos/row5.png" alt="" width="36" height="36" align="absmiddle" /> Row 5 Online
 Online multiplayer game inspired by the classic Sequence, for 2 to 12 players. It has AI at several difficulty levels, accounts, friends, a global ranking, built-in chat, real-time sync, an installable PWA and support for Portuguese, English and Spanish. An admin panel tracks usage metrics, ratings, suggestions with voting and bug reports.
 
 Since I added metrics in December 2025, the game has recorded:
@@ -45,66 +47,76 @@ Since I added metrics in December 2025, the game has recorded:
 | Online rematches | 890 |
 
 **HTML · CSS · JavaScript · jQuery · Firebase (Realtime Database, Auth, Functions) · PWA**
-[🎮 Play](https://game-sequence-multiplayer.web.app) · [💻 Code](https://github.com/Wendell95Araujo/Row-5-Online)
 
-### <img src="assets/logos/dino.png" alt="" height="36" align="absmiddle" /> Dino Dancer
+<a href="https://game-sequence-multiplayer.web.app"><img src="assets/botoes/en-play.svg" alt="Play" height="32" /></a> <a href="https://github.com/Wendell95Araujo/Row-5-Online"><img src="assets/botoes/en-code.svg" alt="Code" height="32" /></a>
+
+### <img src="assets/logos/dino.png" alt="" width="36" height="36" align="absmiddle" /> Dino Dancer
 Endless runner game with an online leaderboard, dynamic weather and gamepad support.
 
 **HTML · CSS · JavaScript · Firebase**
-[🎮 Play](https://wendell-araujo.web.app/games/dino-dancer-game) · [💻 Code](https://github.com/Wendell95Araujo/dinogame.io)
 
-### <img src="assets/logos/forca.png" alt="" height="36" align="absmiddle" /> Hangman
+<a href="https://wendell-araujo.web.app/games/dino-dancer-game"><img src="assets/botoes/en-play.svg" alt="Play" height="32" /></a> <a href="https://github.com/Wendell95Araujo/dinogame.io"><img src="assets/botoes/en-code.svg" alt="Code" height="32" /></a>
+
+### <img src="assets/logos/forca.png" alt="" width="36" height="36" align="absmiddle" /> Hangman
 Digital version of the classic, with random word selection and an interactive interface.
 
 **HTML · CSS · JavaScript**
-[🎮 Play](https://wendell-araujo.web.app/games/jogo-da-forca) · [💻 Code](https://github.com/Wendell95Araujo/jogo-da-forca)
 
-### W-List
+<a href="https://wendell-araujo.web.app/games/jogo-da-forca"><img src="assets/botoes/en-play.svg" alt="Play" height="32" /></a> <a href="https://github.com/Wendell95Araujo/jogo-da-forca"><img src="assets/botoes/en-code.svg" alt="Code" height="32" /></a>
+
+### <img src="assets/logos/wlist.svg" alt="" width="36" height="36" align="absmiddle" /> W-List
 Native Android app for tasks and shopping lists, with widgets, notifications and multiple languages.
 
 **Kotlin · Android**
-[💻 Code](https://github.com/Wendell95Araujo/w-list)
 
-### <img src="assets/logos/instafire.webp" alt="" height="36" align="absmiddle" /> InstaFire
+<a href="https://github.com/Wendell95Araujo/w-list"><img src="assets/botoes/en-code.svg" alt="Code" height="32" /></a>
+
+### <img src="assets/logos/instafire.webp" alt="" width="36" height="36" align="absmiddle" /> InstaFire
 Instagram-inspired app with a feed, gallery and real-time comments.
 
 **JavaScript · jQuery · Cloud Firestore**
-[🌐 Live](https://instafire.vercel.app) · [💻 Code](https://github.com/Wendell95Araujo/insta-fire)
 
-### <img src="assets/logos/firezapp.png" alt="" height="36" align="absmiddle" /> FireZapp
+<a href="https://instafire.vercel.app"><img src="assets/botoes/en-live.svg" alt="Live" height="32" /></a> <a href="https://github.com/Wendell95Araujo/insta-fire"><img src="assets/botoes/en-code.svg" alt="Code" height="32" /></a>
+
+### <img src="assets/logos/firezapp.png" alt="" width="36" height="36" align="absmiddle" /> FireZapp
 Real-time messaging app, WhatsApp-style. Installable as a PWA, with push notifications.
 
 **JavaScript · Firebase (Auth, Firestore, Realtime Database, Storage, Cloud Functions) · PWA**
-🔒 Private code · 🌐 [Live](https://firezapp.web.app)
 
-### <img src="assets/logos/altf4.png" alt="" height="36" align="absmiddle" /> Alt+F4 Simulator
+<img src="assets/botoes/en-private.svg" alt="Private code" height="32" /> <a href="https://firezapp.web.app"><img src="assets/botoes/en-live.svg" alt="Live" height="32" /></a>
+
+### <img src="assets/logos/altf4.png" alt="" width="36" height="36" align="absmiddle" /> Alt+F4 Simulator
 2D "troll" platformer inspired by *I Wanna Be The Guy* and *Level Devil*.
 
 **JavaScript · Canvas**
-🔒 Private code · 🎮 [Play](https://alt-f4-simulator.vercel.app)
 
-### <img src="assets/logos/orcamento.png" alt="" height="36" align="absmiddle" /> My Personal Budget
+<img src="assets/botoes/en-private.svg" alt="Private code" height="32" /> <a href="https://alt-f4-simulator.vercel.app"><img src="assets/botoes/en-play.svg" alt="Play" height="32" /></a>
+
+### <img src="assets/logos/orcamento.png" alt="" width="36" height="36" align="absmiddle" /> My Personal Budget
 Personal finance app with login, a summary dashboard and a statement view. Installable as a PWA.
 
 **HTML · CSS · JavaScript · Firebase · PWA**
-🔒 Private code · 🌐 [Live](https://meu-orcamento-pessoal.vercel.app)
 
-### <img src="assets/logos/nossa-historia.png" alt="" height="36" align="absmiddle" /> Our Story
+<img src="assets/botoes/en-private.svg" alt="Private code" height="32" /> <a href="https://meu-orcamento-pessoal.vercel.app"><img src="assets/botoes/en-live.svg" alt="Live" height="32" /></a>
+
+### <img src="assets/logos/nossa-historia.png" alt="" width="36" height="36" align="absmiddle" /> Our Story
 A slide-style retrospective, with text and photos, telling a couple's story. It navigates by arrow keys or automatic scrolling.
 
 **HTML · CSS · JavaScript · jQuery**
-🔒 Private code · 🌐 [Live](https://nossa-historia-wendell-e-laisa.vercel.app)
 
-### <img src="assets/logos/velha.png" alt="" height="36" align="absmiddle" /> Tic-Tac-Toe
+<img src="assets/botoes/en-private.svg" alt="Private code" height="32" /> <a href="https://nossa-historia-wendell-e-laisa.vercel.app"><img src="assets/botoes/en-live.svg" alt="Live" height="32" /></a>
+
+### <img src="assets/logos/velha.png" alt="" width="36" height="36" align="absmiddle" /> Tic-Tac-Toe
 My first project, built during a course. Two-player tic-tac-toe in plain JavaScript.
 
-[🎮 Play](https://wendell95araujo.github.io/jogodavelha.io/) · [💻 Code](https://github.com/Wendell95Araujo/jogodavelha.io)
+<a href="https://wendell95araujo.github.io/jogodavelha.io/"><img src="assets/botoes/en-play.svg" alt="Play" height="32" /></a> <a href="https://github.com/Wendell95Araujo/jogodavelha.io"><img src="assets/botoes/en-code.svg" alt="Code" height="32" /></a>
 
-### <img src="assets/logos/barbearia.png" alt="" height="36" align="absmiddle" /> Alura Barbershop
+### <img src="assets/logos/barbearia.png" alt="" width="36" height="36" align="absmiddle" /> Alura Barbershop
 Three-page website for a fictional barbershop (home, products and contact), built in an Alura HTML and CSS course.
 
 **HTML · CSS**
-[🌐 Live](https://wendell95araujo.github.io/barbeariaalura.io/) · [💻 Code](https://github.com/Wendell95Araujo/barbeariaalura.io)
+
+<a href="https://wendell95araujo.github.io/barbeariaalura.io/"><img src="assets/botoes/en-live.svg" alt="Live" height="32" /></a> <a href="https://github.com/Wendell95Araujo/barbeariaalura.io"><img src="assets/botoes/en-code.svg" alt="Code" height="32" /></a>
 
 ### More projects
 

@@ -14,7 +14,7 @@
   <g transform="translate(403 118)">
     <circle r="40" fill="none" stroke="#d0d7de" stroke-width="6"/>
     <circle r="40" fill="none" stroke="#0969da" stroke-width="6" stroke-linecap="round"
-      stroke-dasharray="113.7 251.3" transform="rotate(-90)"/>
+      stroke-dasharray="98.0 251.3" transform="rotate(-90)"/>
     <text font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1f2328" text-anchor="middle" dominant-baseline="central">B</text>
   </g>
   <text x="403" y="182" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#656d76" text-anchor="middle">Nota</text>
