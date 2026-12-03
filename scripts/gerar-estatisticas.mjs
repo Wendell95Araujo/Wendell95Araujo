@@ -255,7 +255,7 @@ function cardLinguagens(d, tx, t) {
   <text x="${cx + 18}" y="${cy}" font-family="${FONTE}" font-size="13" fill="${t.texto}">${esc(l.nome)} <tspan fill="${t.suave}">${pct}%</tspan></text>`;
     })
     .join('\n  ');
-  return moldura(495, 180, t, tx.tituloLangs, `<clipPath id="barra"><rect x="24" y="52" width="${larguraBarra}" height="10" rx="5"/></clipPath>
+  return moldura(495, 200, t, tx.tituloLangs, `<clipPath id="barra"><rect x="24" y="52" width="${larguraBarra}" height="10" rx="5"/></clipPath>
   <g clip-path="url(#barra)">
   ${segmentos}
   </g>

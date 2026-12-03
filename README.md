@@ -138,11 +138,11 @@ Site de três páginas para uma barbearia fictícia (início, produtos e contato
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/stats/stats-pt-dark.svg" />
-    <img height="200" alt="Estatísticas do GitHub" src="assets/stats/stats-pt-light.svg" />
+    <img width="49%" alt="Estatísticas do GitHub" src="assets/stats/stats-pt-light.svg" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/stats/langs-pt-dark.svg" />
-    <img height="200" alt="Linguagens mais usadas" src="assets/stats/langs-pt-light.svg" />
+    <img width="49%" alt="Linguagens mais usadas" src="assets/stats/langs-pt-light.svg" />
   </picture>
 </p>
 

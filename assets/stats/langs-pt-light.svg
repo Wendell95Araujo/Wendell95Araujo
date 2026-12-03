@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="495" height="180" viewBox="0 0 495 180" role="img" aria-label="Linguagens mais usadas">
-  <rect x="0.5" y="0.5" width="494" height="179" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="200" viewBox="0 0 495 200" role="img" aria-label="Linguagens mais usadas">
+  <rect x="0.5" y="0.5" width="494" height="199" rx="8" fill="#ffffff" stroke="#d0d7de"/>
   <text x="24" y="36" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#0969da">Linguagens mais usadas</text>
   <clipPath id="barra"><rect x="24" y="52" width="447" height="10" rx="5"/></clipPath>
   <g clip-path="url(#barra)">

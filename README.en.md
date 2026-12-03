@@ -138,11 +138,11 @@ Three-page website for a fictional barbershop (home, products and contact), buil
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/stats/stats-en-dark.svg" />
-    <img height="200" alt="GitHub stats" src="assets/stats/stats-en-light.svg" />
+    <img width="49%" alt="GitHub stats" src="assets/stats/stats-en-light.svg" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/stats/langs-en-dark.svg" />
-    <img height="200" alt="Top languages" src="assets/stats/langs-en-light.svg" />
+    <img width="49%" alt="Top languages" src="assets/stats/langs-en-light.svg" />
   </picture>
 </p>
 
