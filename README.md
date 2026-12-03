@@ -4,7 +4,7 @@
 
 # Olá, eu sou o Wendell Araújo! 👋
 
-**Desenvolvedor de sistemas · Tecnólogo em Gestão da Tecnologia da Informação**
+**Desenvolvedor Full Stack · Design System · Angular · Lit · .NET · Web Components**
 
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-wendell--araujo.web.app-15b6cb?style=for-the-badge&logo=firebase&logoColor=white)](https://wendell-araujo.web.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/wendell-araujo)
@@ -14,32 +14,46 @@
 
 ## 👨‍💻 Sobre mim
 
-- Desenvolvedor na **Drogaria Araujo**, trabalhando com sistemas em uma grande empresa de varejo.
-- Formado em **Gestão da Tecnologia da Informação**.
-- Fora do trabalho, crio sistemas completos (front-end, banco de dados e publicação) para negócios reais e para estudar, sempre com Firebase e JavaScript/TypeScript.
-- Gosto de PWAs, aplicações em tempo real e jogos multiplayer.
+Sou desenvolvedor full stack e gosto de transformar ideias em produtos digitais que funcionam, do pixel na tela à lógica do servidor. Hoje trabalho na **Drogaria Araujo** com APIs em **.NET** e microsserviços para e-commerce. Antes, atuei com **Design Systems** em **Angular** e **Lit**, com foco em acessibilidade e reuso de componentes. Sou graduado em **Gestão da Tecnologia da Informação**, o que me ajuda a ligar o código ao impacto no negócio. Fora do trabalho, crio sistemas completos com Firebase e JavaScript/TypeScript, para clientes reais e para estudar.
 
 ## 🚀 Projetos em destaque
 
-### FS Conceito e Beleza
+### <img src="assets/logos/fs.png" alt="" height="36" align="absmiddle" /> FS Conceito e Beleza
 Sistema de gestão de um salão de beleza, em uso real. Reúne agenda, clientes, atendimentos, caixa, comissões, catálogo e estoque, com perfis de administradora, profissional e recepção. As clientes agendam e acompanham seus horários por um app próprio.
 
 **Angular · TypeScript · Firebase (Realtime Database, Auth, Cloud Functions) · PWA**
 🔒 Código privado · 🌐 [Site do salão](https://fs-conceito-beleza.web.app)
 
-### Row 5 Online
-Jogo de tabuleiro multiplayer para 2 a 12 jogadores, com IA em vários níveis de dificuldade, contas, amigos, ranking global e sincronização em tempo real.
+### <img src="assets/logos/laisa.png" alt="" height="36" align="absmiddle" /> Studio Laisa Novais Hair Concept
+Site institucional responsivo para um salão de beleza. Apresenta serviços, promoções e portfólio, e leva a cliente direto ao WhatsApp para agendar.
 
-**JavaScript · Firebase (Realtime Database, Auth, Functions) · PWA**
+**HTML · CSS · JavaScript · jQuery · Firebase Hosting**
+🔒 Código privado · 🌐 [Ver site](https://laisa-novais-hair-concept.web.app)
+
+### <img src="assets/logos/row5.png" alt="" height="36" align="absmiddle" /> Row 5 Online
+Jogo multiplayer online inspirado no clássico Sequence, para 2 a 12 jogadores. Tem IA em vários níveis de dificuldade, contas, amigos, ranking global, chat integrado, sincronização em tempo real, PWA instalável e suporte a português, inglês e espanhol. Um painel administrativo acompanha métricas de uso, avaliações, sugestões com votação e relatórios de bugs.
+
+Desde que implementei as métricas, em dezembro de 2025, o jogo registrou:
+
+| Indicador | Total |
+|---|---|
+| Sessões | 1.962 |
+| Partidas iniciadas | 5.087 |
+| Partidas concluídas | 4.944 |
+| Salas online criadas | 705 |
+| Mensagens no chat | 1.403 |
+| Revanches online | 890 |
+
+**HTML · CSS · JavaScript · jQuery · Firebase (Realtime Database, Auth, Functions) · PWA**
 [🎮 Jogar](https://game-sequence-multiplayer.web.app) · [💻 Código](https://github.com/Wendell95Araujo/Row-5-Online)
 
-### Dino Dancer
+### <img src="assets/logos/dino.png" alt="" height="36" align="absmiddle" /> Dino Dancer
 Jogo "endless runner" com placar de líderes online, clima dinâmico e suporte a controle de videogame.
 
 **HTML · CSS · JavaScript · Firebase**
 [🎮 Jogar](https://wendell-araujo.web.app/games/dino-dancer-game) · [💻 Código](https://github.com/Wendell95Araujo/dinogame.io)
 
-### Jogo da Forca
+### <img src="assets/logos/forca.png" alt="" height="36" align="absmiddle" /> Jogo da Forca
 Versão digital do clássico, com sorteio de palavras e interface interativa.
 
 **HTML · CSS · JavaScript**
@@ -51,16 +65,54 @@ Aplicativo Android nativo para tarefas e listas de compras, com widgets, notific
 **Kotlin · Android**
 [💻 Código](https://github.com/Wendell95Araujo/w-list)
 
-### InstaFire
+### <img src="assets/logos/instafire.webp" alt="" height="36" align="absmiddle" /> InstaFire
 Aplicação inspirada no Instagram, com feed, galeria e comentários em tempo real.
 
 **JavaScript · jQuery · Cloud Firestore**
 [🌐 Ver online](https://instafire.vercel.app) · [💻 Código](https://github.com/Wendell95Araujo/insta-fire)
 
-### Jogo da Velha
-Jogo da velha para dois jogadores, em JavaScript puro.
+### <img src="assets/logos/firezapp.png" alt="" height="36" align="absmiddle" /> FireZapp
+App de mensagens em tempo real, no estilo do WhatsApp. É instalável como PWA e envia notificações push.
+
+**JavaScript · Firebase (Auth, Firestore, Realtime Database, Storage, Cloud Functions) · PWA**
+🔒 Código privado · 🌐 [Ver online](https://firezapp.web.app)
+
+### <img src="assets/logos/altf4.png" alt="" height="36" align="absmiddle" /> Alt+F4 Simulator
+Jogo de plataforma 2D "troll", inspirado em *I Wanna Be The Guy* e *Level Devil*.
+
+**JavaScript · Canvas**
+🔒 Código privado · 🎮 [Jogar](https://alt-f4-simulator.vercel.app)
+
+### <img src="assets/logos/orcamento.png" alt="" height="36" align="absmiddle" /> Meu Orçamento Pessoal
+Aplicativo de controle financeiro pessoal, com login, painel de resumo e extrato. Instalável como PWA.
+
+**HTML · CSS · JavaScript · Firebase · PWA**
+🔒 Código privado · 🌐 [Ver online](https://meu-orcamento-pessoal.vercel.app)
+
+### <img src="assets/logos/nossa-historia.png" alt="" height="36" align="absmiddle" /> Nossa História
+Retrospectiva em formato de slides, com textos e fotos, que conta a história de um casal. Navega por setas ou por rolagem automática.
+
+**HTML · CSS · JavaScript · jQuery**
+🔒 Código privado · 🌐 [Ver online](https://nossa-historia-wendell-e-laisa.vercel.app)
+
+### <img src="assets/logos/velha.png" alt="" height="36" align="absmiddle" /> Jogo da Velha
+Meu primeiro projeto, feito durante um curso. Jogo da velha para dois jogadores, em JavaScript puro.
 
 [🎮 Jogar](https://wendell95araujo.github.io/jogodavelha.io/) · [💻 Código](https://github.com/Wendell95Araujo/jogodavelha.io)
+
+### <img src="assets/logos/barbearia.png" alt="" height="36" align="absmiddle" /> Barbearia Alura
+Site de três páginas para uma barbearia fictícia (início, produtos e contato), criado em um curso de HTML e CSS da Alura.
+
+**HTML · CSS**
+[🌐 Ver online](https://wendell95araujo.github.io/barbeariaalura.io/) · [💻 Código](https://github.com/Wendell95Araujo/barbeariaalura.io)
+
+### Outros projetos
+
+- **Cruzeirense:** brincadeira com três opções: "sou cruzeirense", "assistindo jogo do Cruzeiro" e "feliz". Marcar "feliz" desliga as outras duas, e marcar qualquer uma delas derruba o "feliz". Tocando o hino do Cruzeiro, feito com Web Audio API. [Ver online](https://wendell95araujo.github.io/cruzeirense/) · [Código](https://github.com/Wendell95Araujo/cruzeirense)
+- **Aluramidi:** teclado de ritmos tocado pelo mouse ou pelo teclado, feito em um curso de JavaScript da Alura. [Ver online](https://wendell95araujo.github.io/aluramidi/) · [Código](https://github.com/Wendell95Araujo/aluramidi)
+- **Receitas Incríveis:** site de receitas responsivo, com conteúdo carregado dinamicamente em JavaScript e componentes Web Awesome. [Ver online](https://receitas-incriveis-wma.web.app) · [Código](https://github.com/Wendell95Araujo/receitas-incriveis)
+- **Faculdade Digital:** site institucional para uma faculdade, com foco em navegação clara. [Ver online](https://wendell95araujo.github.io/faculdade-digital/) · [Código](https://github.com/Wendell95Araujo/faculdade-digital)
+- **Beatriz Store:** protótipo de front-end de um e-commerce de moda. [Ver online](https://wendell95araujo.github.io/beatriz-store/) · [Código](https://github.com/Wendell95Araujo/beatriz-store)
 
 ➡️ Veja todos no meu **[portfólio](https://wendell-araujo.web.app)**.
 
@@ -71,7 +123,9 @@ Jogo da velha para dois jogadores, em JavaScript puro.
 ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
 ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
+![Lit](https://img.shields.io/badge/lit-324FFF?style=for-the-badge&logo=lit&logoColor=white)
 ![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase&logoColor=white)
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)

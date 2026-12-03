@@ -4,7 +4,7 @@
 
 # Hi, I'm Wendell Araújo! 👋
 
-**Software developer · IT Management graduate**
+**Full Stack Developer · Design System · Angular · Lit · .NET · Web Components**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-wendell--araujo.web.app-15b6cb?style=for-the-badge&logo=firebase&logoColor=white)](https://wendell-araujo.web.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/wendell-araujo)
@@ -14,32 +14,46 @@
 
 ## 👨‍💻 About me
 
-- Developer at **Drogaria Araujo**, working on systems at a large retail company.
-- Graduated in **Information Technology Management**.
-- Outside of work, I build complete systems (front end, database and deployment) for real businesses and for study, mostly with Firebase and JavaScript/TypeScript.
-- I enjoy PWAs, real-time applications and multiplayer games.
+I'm a full stack developer who likes turning ideas into digital products that work, from the pixel on the screen to the server logic. I currently work at **Drogaria Araujo** on **.NET** APIs and microservices for e-commerce. Before that, I worked on **Design Systems** with **Angular** and **Lit**, focused on accessibility and component reuse. I hold a degree in **Information Technology Management**, which helps me connect code to business impact. Outside of work, I build complete systems with Firebase and JavaScript/TypeScript, for real clients and for study.
 
 ## 🚀 Featured projects
 
-### FS Conceito e Beleza
+### <img src="assets/logos/fs.png" alt="" height="36" align="absmiddle" /> FS Conceito e Beleza
 Management system for a beauty salon, in real use. It covers scheduling, clients, appointments, cash register, commissions, catalog and inventory, with admin, professional and front-desk roles. Clients book and follow their appointments in a dedicated app.
 
 **Angular · TypeScript · Firebase (Realtime Database, Auth, Cloud Functions) · PWA**
 🔒 Private code · 🌐 [Salon website](https://fs-conceito-beleza.web.app)
 
-### Row 5 Online
-Multiplayer board game for 2 to 12 players, with AI at several difficulty levels, accounts, friends, a global ranking and real-time sync.
+### <img src="assets/logos/laisa.png" alt="" height="36" align="absmiddle" /> Studio Laisa Novais Hair Concept
+Responsive website for a beauty salon. It presents services, promotions and a portfolio, and sends clients straight to WhatsApp to book.
 
-**JavaScript · Firebase (Realtime Database, Auth, Functions) · PWA**
+**HTML · CSS · JavaScript · jQuery · Firebase Hosting**
+🔒 Private code · 🌐 [Visit site](https://laisa-novais-hair-concept.web.app)
+
+### <img src="assets/logos/row5.png" alt="" height="36" align="absmiddle" /> Row 5 Online
+Online multiplayer game inspired by the classic Sequence, for 2 to 12 players. It has AI at several difficulty levels, accounts, friends, a global ranking, built-in chat, real-time sync, an installable PWA and support for Portuguese, English and Spanish. An admin panel tracks usage metrics, ratings, suggestions with voting and bug reports.
+
+Since I added metrics in December 2025, the game has recorded:
+
+| Metric | Total |
+|---|---|
+| Sessions | 1,962 |
+| Matches started | 5,087 |
+| Matches completed | 4,944 |
+| Online rooms created | 705 |
+| Chat messages | 1,403 |
+| Online rematches | 890 |
+
+**HTML · CSS · JavaScript · jQuery · Firebase (Realtime Database, Auth, Functions) · PWA**
 [🎮 Play](https://game-sequence-multiplayer.web.app) · [💻 Code](https://github.com/Wendell95Araujo/Row-5-Online)
 
-### Dino Dancer
+### <img src="assets/logos/dino.png" alt="" height="36" align="absmiddle" /> Dino Dancer
 Endless runner game with an online leaderboard, dynamic weather and gamepad support.
 
 **HTML · CSS · JavaScript · Firebase**
 [🎮 Play](https://wendell-araujo.web.app/games/dino-dancer-game) · [💻 Code](https://github.com/Wendell95Araujo/dinogame.io)
 
-### Hangman
+### <img src="assets/logos/forca.png" alt="" height="36" align="absmiddle" /> Hangman
 Digital version of the classic, with random word selection and an interactive interface.
 
 **HTML · CSS · JavaScript**
@@ -51,16 +65,54 @@ Native Android app for tasks and shopping lists, with widgets, notifications and
 **Kotlin · Android**
 [💻 Code](https://github.com/Wendell95Araujo/w-list)
 
-### InstaFire
+### <img src="assets/logos/instafire.webp" alt="" height="36" align="absmiddle" /> InstaFire
 Instagram-inspired app with a feed, gallery and real-time comments.
 
 **JavaScript · jQuery · Cloud Firestore**
 [🌐 Live](https://instafire.vercel.app) · [💻 Code](https://github.com/Wendell95Araujo/insta-fire)
 
-### Tic-Tac-Toe
-Two-player tic-tac-toe in plain JavaScript.
+### <img src="assets/logos/firezapp.png" alt="" height="36" align="absmiddle" /> FireZapp
+Real-time messaging app, WhatsApp-style. Installable as a PWA, with push notifications.
+
+**JavaScript · Firebase (Auth, Firestore, Realtime Database, Storage, Cloud Functions) · PWA**
+🔒 Private code · 🌐 [Live](https://firezapp.web.app)
+
+### <img src="assets/logos/altf4.png" alt="" height="36" align="absmiddle" /> Alt+F4 Simulator
+2D "troll" platformer inspired by *I Wanna Be The Guy* and *Level Devil*.
+
+**JavaScript · Canvas**
+🔒 Private code · 🎮 [Play](https://alt-f4-simulator.vercel.app)
+
+### <img src="assets/logos/orcamento.png" alt="" height="36" align="absmiddle" /> My Personal Budget
+Personal finance app with login, a summary dashboard and a statement view. Installable as a PWA.
+
+**HTML · CSS · JavaScript · Firebase · PWA**
+🔒 Private code · 🌐 [Live](https://meu-orcamento-pessoal.vercel.app)
+
+### <img src="assets/logos/nossa-historia.png" alt="" height="36" align="absmiddle" /> Our Story
+A slide-style retrospective, with text and photos, telling a couple's story. It navigates by arrow keys or automatic scrolling.
+
+**HTML · CSS · JavaScript · jQuery**
+🔒 Private code · 🌐 [Live](https://nossa-historia-wendell-e-laisa.vercel.app)
+
+### <img src="assets/logos/velha.png" alt="" height="36" align="absmiddle" /> Tic-Tac-Toe
+My first project, built during a course. Two-player tic-tac-toe in plain JavaScript.
 
 [🎮 Play](https://wendell95araujo.github.io/jogodavelha.io/) · [💻 Code](https://github.com/Wendell95Araujo/jogodavelha.io)
+
+### <img src="assets/logos/barbearia.png" alt="" height="36" align="absmiddle" /> Alura Barbershop
+Three-page website for a fictional barbershop (home, products and contact), built in an Alura HTML and CSS course.
+
+**HTML · CSS**
+[🌐 Live](https://wendell95araujo.github.io/barbeariaalura.io/) · [💻 Code](https://github.com/Wendell95Araujo/barbeariaalura.io)
+
+### More projects
+
+- **Cruzeirense:** a joke page with three toggles: "I'm a Cruzeiro fan", "watching a Cruzeiro match" and "happy". Turning on "happy" switches the other two off, and turning on either of them knocks "happy" down. It plays the Cruzeiro anthem, built with the Web Audio API. [Live](https://wendell95araujo.github.io/cruzeirense/) · [Code](https://github.com/Wendell95Araujo/cruzeirense)
+- **Aluramidi:** a drum pad played with the mouse or keyboard, built in an Alura JavaScript course. [Live](https://wendell95araujo.github.io/aluramidi/) · [Code](https://github.com/Wendell95Araujo/aluramidi)
+- **Incredible Recipes:** responsive recipe website with content loaded dynamically in JavaScript and Web Awesome components. [Live](https://receitas-incriveis-wma.web.app) · [Code](https://github.com/Wendell95Araujo/receitas-incriveis)
+- **Faculdade Digital:** institutional website for a college, focused on clear navigation. [Live](https://wendell95araujo.github.io/faculdade-digital/) · [Code](https://github.com/Wendell95Araujo/faculdade-digital)
+- **Beatriz Store:** front-end prototype of a fashion e-commerce site. [Live](https://wendell95araujo.github.io/beatriz-store/) · [Code](https://github.com/Wendell95Araujo/beatriz-store)
 
 ➡️ See them all in my **[portfolio](https://wendell-araujo.web.app)**.
 
@@ -71,7 +123,9 @@ Two-player tic-tac-toe in plain JavaScript.
 ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
 ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
+![Lit](https://img.shields.io/badge/lit-324FFF?style=for-the-badge&logo=lit&logoColor=white)
 ![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase&logoColor=white)
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
