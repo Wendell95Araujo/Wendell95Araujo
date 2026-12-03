@@ -17,7 +17,7 @@
   <circle cx="29" cy="111" r="5" fill="#663399"/>
   <text x="42" y="116" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328">CSS <tspan fill="#656d76">9.1%</tspan></text>
   <circle cx="254" cy="111" r="5" fill="#3572A5"/>
-  <text x="267" y="116" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328">Python <tspan fill="#656d76">9.0%</tspan></text>
+  <text x="267" y="116" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328">Python <tspan fill="#656d76">8.9%</tspan></text>
   <circle cx="29" cy="137" r="5" fill="#3178c6"/>
   <text x="42" y="142" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328">TypeScript <tspan fill="#656d76">7.1%</tspan></text>
   <circle cx="254" cy="137" r="5" fill="#4F5D95"/>

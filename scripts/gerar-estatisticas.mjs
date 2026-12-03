@@ -39,6 +39,27 @@ async function gql(query, tentativas = 4) {
   throw new Error('Falha na API do GitHub: ' + ultimoErro.message);
 }
 
+// Nota (S, A+, A, A-, B+, B, B-, C+, C): mesma fórmula do projeto github-readme-stats
+// (src/calculateRank.js), usando a contagem de commits de todos os anos.
+function calcularNota({ commits, prs, issues, reviews, stars, followers }) {
+  const expCdf = (x) => 1 - 2 ** -x;
+  const logNormalCdf = (x) => x / (1 + x);
+  const pesos = { commits: 2, prs: 3, issues: 1, reviews: 1, stars: 4, followers: 1 };
+  const total = Object.values(pesos).reduce((a, b) => a + b, 0);
+  const rank =
+    1 -
+    (pesos.commits * expCdf(commits / 1000) +
+      pesos.prs * expCdf(prs / 50) +
+      pesos.issues * expCdf(issues / 25) +
+      pesos.reviews * expCdf(reviews / 2) +
+      pesos.stars * logNormalCdf(stars / 50) +
+      pesos.followers * logNormalCdf(followers / 10)) /
+      total;
+  const limites = [1, 12.5, 25, 37.5, 50, 62.5, 75, 87.5, 100];
+  const niveis = ['S', 'A+', 'A', 'A-', 'B+', 'B', 'B-', 'C+', 'C'];
+  return { nivel: niveis[limites.findIndex((l) => rank * 100 <= l)], percentil: rank * 100 };
+}
+
 async function coletar() {
   const { user: eu } = await gql(`{ user(login: "${LOGIN}") { id } }`);
   const base = await gql(`{
@@ -47,6 +68,7 @@ async function coletar() {
       pullRequests { totalCount }
       issues { totalCount }
       id
+      followers { totalCount }
       repositories(ownerAffiliations: OWNER, isFork: false, first: 100) {
         totalCount
         nodes {
@@ -75,14 +97,16 @@ async function coletar() {
   const aliases = [];
   for (let y = anoInicial; y <= anoAtual; y++) {
     aliases.push(`a${y}: contributionsCollection(from: "${y}-01-01T00:00:00Z", to: "${y}-12-31T23:59:59Z") {
-      totalCommitContributions restrictedContributionsCount }`);
+      totalCommitContributions restrictedContributionsCount totalPullRequestReviewContributions }`);
   }
   const anos = await gql(`{ user(login: "${LOGIN}") { ${aliases.join('\n')} } }`);
   let commitsPublicos = 0;
   let commitsPrivados = 0;
+  let reviews = 0;
   for (const v of Object.values(anos.user)) {
     commitsPublicos += v.totalCommitContributions;
     commitsPrivados += v.restrictedContributionsCount;
+    reviews += v.totalPullRequestReviewContributions;
   }
 
   const repos = u.repositories.nodes;
@@ -107,7 +131,20 @@ async function coletar() {
     }
   }
 
+  const estrelas = repos.reduce((s, r) => s + r.stargazerCount, 0);
+  const nota = calcularNota({
+    commits: commitsAutor,
+    prs: u.pullRequests.totalCount,
+    issues: u.issues.totalCount,
+    reviews,
+    stars: estrelas,
+    followers: u.followers.totalCount,
+  });
+
   return {
+    nota,
+    reviews,
+    seguidores: u.followers.totalCount,
     commits: commitsAutor,
     commitsAutor,
     commitsTotais,
@@ -116,7 +153,7 @@ async function coletar() {
     prs: u.pullRequests.totalCount,
     issues: u.issues.totalCount,
     repos: u.repositories.totalCount,
-    estrelas: repos.reduce((s, r) => s + r.stargazerCount, 0),
+    estrelas,
     linguagens: [...linguagens.values()].sort((a, b) => b.bytes - a.bytes),
   };
 }
@@ -136,6 +173,7 @@ const TEXTOS = {
     issues: 'Issues',
     repos: 'Repositórios',
     estrelas: 'Estrelas recebidas',
+    nota: 'Nota',
   },
   en: {
     locale: 'en-US',
@@ -146,6 +184,7 @@ const TEXTOS = {
     issues: 'Issues',
     repos: 'Repositories',
     estrelas: 'Stars received',
+    nota: 'Rank',
   },
 };
 
@@ -174,10 +213,22 @@ function cardStats(d, tx, t) {
     .map(([nome, valor], i) => {
       const y = 70 + i * 26;
       return `<text x="24" y="${y}" font-family="${FONTE}" font-size="14" fill="${t.suave}">${esc(nome)}</text>
-  <text x="471" y="${y}" font-family="${FONTE}" font-size="14" font-weight="600" fill="${t.texto}" text-anchor="end">${fmt.format(valor)}</text>`;
+  <text x="310" y="${y}" font-family="${FONTE}" font-size="14" font-weight="600" fill="${t.texto}" text-anchor="end">${fmt.format(valor)}</text>`;
     })
     .join('\n  ');
-  return moldura(495, 200, t, tx.tituloStats, corpo);
+
+  // Círculo da nota: o anel preenche mais quanto melhor o percentil.
+  const raio = 40;
+  const circ = 2 * Math.PI * raio;
+  const preenchido = Math.max(0, Math.min(1, (100 - d.nota.percentil) / 100));
+  const nota = `<g transform="translate(403 118)">
+    <circle r="${raio}" fill="none" stroke="${t.borda}" stroke-width="6"/>
+    <circle r="${raio}" fill="none" stroke="${t.destaque}" stroke-width="6" stroke-linecap="round"
+      stroke-dasharray="${(circ * preenchido).toFixed(1)} ${circ.toFixed(1)}" transform="rotate(-90)"/>
+    <text font-family="${FONTE}" font-size="30" font-weight="700" fill="${t.texto}" text-anchor="middle" dominant-baseline="central">${esc(d.nota.nivel)}</text>
+  </g>
+  <text x="403" y="182" font-family="${FONTE}" font-size="12" fill="${t.suave}" text-anchor="middle">${esc(tx.nota)}</text>`;
+  return moldura(495, 200, t, tx.tituloStats, corpo + '\n  ' + nota);
 }
 
 function cardLinguagens(d, tx, t) {
@@ -220,5 +271,5 @@ for (const [idioma, tx] of Object.entries(TEXTOS)) {
   }
 }
 console.log(
-  `commits (por repositorio): ${dados.commitsAutor} do autor de ${dados.commitsTotais} nos repos | perfil: ${dados.commitsPublicos} publicos + ${dados.commitsPrivados} privados | prs ${dados.prs} | issues ${dados.issues} | repos ${dados.repos} | estrelas ${dados.estrelas} | linguagens ${dados.linguagens.length}`
+  `commits (por repositorio): ${dados.commitsAutor} do autor de ${dados.commitsTotais} nos repos | perfil: ${dados.commitsPublicos} publicos + ${dados.commitsPrivados} privados | prs ${dados.prs} | issues ${dados.issues} | repos ${dados.repos} | estrelas ${dados.estrelas} | linguagens ${dados.linguagens.length} | reviews ${dados.reviews} | seguidores ${dados.seguidores} | nota ${dados.nota.nivel} (percentil ${dados.nota.percentil.toFixed(1)})`
 );
