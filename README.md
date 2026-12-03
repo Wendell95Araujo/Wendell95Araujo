@@ -136,8 +136,8 @@ Site de três páginas para uma barbearia fictícia (início, produtos e contato
 ## 📊 Estatísticas do GitHub
 
 <p align="center">
-  <img height="170" alt="Estatísticas do GitHub" src="https://github-readme-stats.vercel.app/api?username=Wendell95Araujo&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=transparent" />
-  <img height="170" alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Wendell95Araujo&hide_border=true&layout=compact&theme=transparent" />
+  <img height="170" alt="Estatísticas do GitHub" src="https://github-readme-stats-fast.vercel.app/api?username=Wendell95Araujo&show_icons=true&hide_border=true&include_all_commits=true&theme=transparent" />
+  <img height="170" alt="Linguagens mais usadas" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Wendell95Araujo&hide_border=true&layout=compact&theme=transparent" />
 </p>
 
 ## 📫 Contato

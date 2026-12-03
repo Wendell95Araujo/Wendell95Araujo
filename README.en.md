@@ -136,8 +136,8 @@ Three-page website for a fictional barbershop (home, products and contact), buil
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Wendell95Araujo&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=transparent" />
-  <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Wendell95Araujo&hide_border=true&layout=compact&theme=transparent" />
+  <img height="170" alt="GitHub stats" src="https://github-readme-stats-fast.vercel.app/api?username=Wendell95Araujo&show_icons=true&hide_border=true&include_all_commits=true&theme=transparent" />
+  <img height="170" alt="Top languages" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Wendell95Araujo&hide_border=true&layout=compact&theme=transparent" />
 </p>
 
 ## 📫 Contact
