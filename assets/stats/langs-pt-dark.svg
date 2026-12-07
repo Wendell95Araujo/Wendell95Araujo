@@ -11,7 +11,7 @@
   <rect x="464" y="52" width="7" height="10" fill="#4F5D95"/>
   </g>
   <circle cx="29" cy="85" r="5" fill="#f1e05a"/>
-  <text x="42" y="90" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3">JavaScript <tspan fill="#8b949e">41.7%</tspan></text>
+  <text x="42" y="90" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3">JavaScript <tspan fill="#8b949e">41.6%</tspan></text>
   <circle cx="254" cy="85" r="5" fill="#e34c26"/>
   <text x="267" y="90" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3">HTML <tspan fill="#8b949e">31.2%</tspan></text>
   <circle cx="29" cy="111" r="5" fill="#3572A5"/>
