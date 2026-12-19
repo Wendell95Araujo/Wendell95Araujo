@@ -11,15 +11,15 @@
   <rect x="464" y="52" width="7" height="10" fill="#4F5D95"/>
   </g>
   <circle cx="29" cy="85" r="5" fill="#f1e05a"/>
-  <text x="42" y="90" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3">JavaScript <tspan fill="#8b949e">43.0%</tspan></text>
+  <text x="42" y="90" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3">JavaScript <tspan fill="#8b949e">42.9%</tspan></text>
   <circle cx="254" cy="85" r="5" fill="#e34c26"/>
   <text x="267" y="90" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3">HTML <tspan fill="#8b949e">29.3%</tspan></text>
   <circle cx="29" cy="111" r="5" fill="#663399"/>
   <text x="42" y="116" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3">CSS <tspan fill="#8b949e">9.2%</tspan></text>
   <circle cx="254" cy="111" r="5" fill="#3572A5"/>
-  <text x="267" y="116" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3">Python <tspan fill="#8b949e">8.7%</tspan></text>
+  <text x="267" y="116" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3">Python <tspan fill="#8b949e">8.6%</tspan></text>
   <circle cx="29" cy="137" r="5" fill="#3178c6"/>
-  <text x="42" y="142" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3">TypeScript <tspan fill="#8b949e">8.2%</tspan></text>
+  <text x="42" y="142" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3">TypeScript <tspan fill="#8b949e">8.3%</tspan></text>
   <circle cx="254" cy="137" r="5" fill="#4F5D95"/>
   <text x="267" y="142" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3">PHP <tspan fill="#8b949e">0.9%</tspan></text>
 </svg>
